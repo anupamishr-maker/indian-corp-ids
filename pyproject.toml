@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "indian-corp-ids"
+version = "0.1.0"
+description = "Format validators for Indian corporate and tax identifiers (CIN, DIN, PAN, GSTIN, LLPIN)"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.9"
+authors = [{ name = "Anupam" }]
+keywords = ["india", "cin", "pan", "gstin", "din", "llpin", "validation", "compliance"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "License :: OSI Approved :: MIT License",
+  "Operating System :: OS Independent",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
